@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-01",
+  "puzzle": {
+    "start": "QUILT",
+    "goal": "OLIVE",
+    "best": 14,
+    "path": [
+      "QUILT",
+      "GUILT",
+      "CHILL",
+      "CHILE",
+      "CHIVE",
+      "OLIVE"
+    ]
+  },
+  "need": "stone",
+  "tricky": true,
+  "difficulty": {
+    "depth": 4,
+    "pocketsBeside": 2,
+    "traps": [
+      {
+        "at": "QUILT",
+        "door": "QUIET",
+        "loses": 4,
+        "pocket": false
+      },
+      {
+        "at": "GUILE",
+        "door": "CUTIE",
+        "loses": 3,
+        "pocket": false
+      },
+      {
+        "at": "GUILE",
+        "door": "GUIDE",
+        "loses": 2,
+        "pocket": false
+      }
+    ],
+    "pocketTrap": false,
+    "parChance": 0.01
+  },
+  "inkPots": {
+    "pots": [
+      "GUILE",
+      "QUILL",
+      "GUILD"
+    ],
+    "best": 13,
+    "walk": [
+      "QUILT",
+      "GUILT",
+      "GUILE",
+      "CHILE",
+      "CHIVE",
+      "OLIVE"
+    ]
+  },
+  "onRoute": {
+    "CHILE": 8,
+    "CHILL": 6,
+    "CHIVE": 11,
+    "GUILE": 6,
+    "GUILT": 3,
+    "OLIVE": 14,
+    "QUILT": 0
+  },
+  "solve": {
+    "direction": "either",
+    "texture": "shuffle"
+  }
+}
