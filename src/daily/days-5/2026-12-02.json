@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-02",
+  "puzzle": {
+    "start": "LUMPY",
+    "goal": "CURLY",
+    "best": 14,
+    "path": [
+      "LUMPY",
+      "BUMPY",
+      "PUPPY",
+      "BURLY",
+      "SURLY",
+      "CURLY"
+    ]
+  },
+  "need": "letter",
+  "tricky": true,
+  "difficulty": {
+    "depth": 3,
+    "pocketsBeside": 0,
+    "traps": [
+      {
+        "at": "LUMPY",
+        "door": "DUMPY",
+        "loses": 2,
+        "pocket": false
+      },
+      {
+        "at": "LUMPY",
+        "door": "JUMPY",
+        "loses": 1,
+        "pocket": false
+      }
+    ],
+    "pocketTrap": false,
+    "parChance": 0.01
+  },
+  "inkPots": {
+    "pots": [
+      "JUMPY",
+      "PULPY"
+    ],
+    "best": 14,
+    "walk": [
+      "LUMPY",
+      "BUMPY",
+      "PUPPY",
+      "BURLY",
+      "SURLY",
+      "CURLY"
+    ]
+  },
+  "onRoute": {
+    "BUMPY": 3,
+    "BURLY": 9,
+    "CURLY": 14,
+    "LUMPY": 0,
+    "PUPPY": 6,
+    "SURLY": 11
+  },
+  "solve": {
+    "direction": "either",
+    "texture": "shuffle"
+  }
+}
