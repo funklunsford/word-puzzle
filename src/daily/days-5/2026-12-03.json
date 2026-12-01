@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-03",
+  "puzzle": {
+    "start": "SHARK",
+    "goal": "SPACE",
+    "best": 13,
+    "path": [
+      "SHARK",
+      "SNARL",
+      "SNARE",
+      "SPARE",
+      "SPADE",
+      "SPACE"
+    ]
+  },
+  "need": "letter",
+  "tricky": true,
+  "difficulty": {
+    "depth": 2,
+    "pocketsBeside": 0,
+    "traps": [
+      {
+        "at": "SHARK",
+        "door": "SPARK",
+        "loses": 4,
+        "pocket": false
+      },
+      {
+        "at": "SHARK",
+        "door": "SHARD",
+        "loses": 2,
+        "pocket": false
+      },
+      {
+        "at": "SHARK",
+        "door": "SHARP",
+        "loses": 2,
+        "pocket": false
+      }
+    ],
+    "pocketTrap": false,
+    "parChance": 0.02
+  },
+  "inkPots": {
+    "pots": [
+      "SPATE",
+      "SNARK",
+      "SHARP"
+    ],
+    "best": 13,
+    "walk": [
+      "SHARK",
+      "SNARL",
+      "SNARE",
+      "SPARE",
+      "SPADE",
+      "SPACE"
+    ]
+  },
+  "onRoute": {
+    "SHARK": 0,
+    "SNARE": 5,
+    "SNARL": 3,
+    "SPACE": 13,
+    "SPADE": 11,
+    "SPARE": 8
+  },
+  "solve": {
+    "direction": "goal",
+    "texture": "leap"
+  }
+}
