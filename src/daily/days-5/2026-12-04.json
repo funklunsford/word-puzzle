@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-04",
+  "puzzle": {
+    "start": "BULLY",
+    "goal": "DOILY",
+    "best": 15,
+    "path": [
+      "BULLY",
+      "DULLY",
+      "FULLY",
+      "FILLY",
+      "FOLLY",
+      "DOLLY",
+      "DOILY"
+    ]
+  },
+  "need": "stone",
+  "tricky": true,
+  "difficulty": {
+    "depth": 4,
+    "pocketsBeside": 0,
+    "traps": [
+      {
+        "at": "DULLY",
+        "door": "GULLY",
+        "loses": 6,
+        "pocket": false
+      },
+      {
+        "at": "BULLY",
+        "door": "BILLY",
+        "loses": 4,
+        "pocket": false
+      }
+    ],
+    "pocketTrap": false,
+    "parChance": 0.05
+  },
+  "inkPots": {
+    "pots": [
+      "HOLLY",
+      "BILLY"
+    ],
+    "best": 15,
+    "walk": [
+      "BULLY",
+      "DULLY",
+      "FULLY",
+      "FILLY",
+      "FOLLY",
+      "DOLLY",
+      "DOILY"
+    ]
+  },
+  "onRoute": {
+    "BULLY": 0,
+    "DOILY": 15,
+    "DOLLY": 14,
+    "DULLY": 3,
+    "FILLY": 8,
+    "FOLLY": 11,
+    "FULLY": 6
+  },
+  "solve": {
+    "direction": "middle",
+    "texture": "ladder"
+  }
+}
