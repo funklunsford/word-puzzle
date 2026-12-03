@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-05",
+  "puzzle": {
+    "start": "CIDER",
+    "goal": "GLADE",
+    "best": 15,
+    "path": [
+      "CIDER",
+      "CRIED",
+      "GRILL",
+      "GRAIL",
+      "GRADE",
+      "GLADE"
+    ]
+  },
+  "need": "stone",
+  "tricky": true,
+  "difficulty": {
+    "depth": 2,
+    "pocketsBeside": 1,
+    "traps": [
+      {
+        "at": "CIDER",
+        "door": "OTTER",
+        "loses": 6,
+        "pocket": false
+      },
+      {
+        "at": "CRIED",
+        "door": "CITED",
+        "loses": 6,
+        "pocket": false
+      },
+      {
+        "at": "CIDER",
+        "door": "OLDER",
+        "loses": 4,
+        "pocket": false
+      }
+    ],
+    "pocketTrap": false,
+    "parChance": 0.05
+  },
+  "inkPots": {
+    "pots": [
+      "OLDER"
+    ],
+    "best": 15,
+    "walk": [
+      "CIDER",
+      "CRIED",
+      "GRILL",
+      "GRAIL",
+      "GRADE",
+      "GLADE"
+    ]
+  },
+  "onRoute": {
+    "CIDER": 0,
+    "CRIED": 3,
+    "GLADE": 15,
+    "GRADE": 12,
+    "GRAIL": 9,
+    "GRILL": 6
+  },
+  "solve": {
+    "direction": "either",
+    "texture": "shuffle"
+  }
+}
