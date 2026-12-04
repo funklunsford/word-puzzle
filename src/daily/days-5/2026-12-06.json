@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-06",
+  "puzzle": {
+    "start": "SHOUT",
+    "goal": "SNIFF",
+    "best": 15,
+    "path": [
+      "SHOUT",
+      "SHORT",
+      "SHIRT",
+      "SHIRE",
+      "SNIPE",
+      "SNIFF"
+    ]
+  },
+  "need": "letter",
+  "tricky": true,
+  "difficulty": {
+    "depth": 2,
+    "pocketsBeside": 3,
+    "traps": [
+      {
+        "at": "SHOUT",
+        "door": "SNOUT",
+        "loses": 4,
+        "pocket": false
+      },
+      {
+        "at": "SHOUT",
+        "door": "STOUT",
+        "loses": 4,
+        "pocket": false
+      }
+    ],
+    "pocketTrap": false,
+    "parChance": 0.03
+  },
+  "inkPots": {
+    "pots": [
+      "SHORE",
+      "SNORT"
+    ],
+    "best": 14,
+    "walk": [
+      "SHOUT",
+      "SHORT",
+      "SHORE",
+      "SHIRE",
+      "SNIPE",
+      "SNIFF"
+    ]
+  },
+  "onRoute": {
+    "SHIRE": 9,
+    "SHIRT": 6,
+    "SHORE": 6,
+    "SHORT": 3,
+    "SHOUT": 0,
+    "SNIFF": 15,
+    "SNIPE": 12
+  },
+  "solve": {
+    "direction": "start",
+    "texture": "shuffle"
+  }
+}
