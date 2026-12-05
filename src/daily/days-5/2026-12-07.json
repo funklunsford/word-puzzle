@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-07",
+  "puzzle": {
+    "start": "PAPER",
+    "goal": "HOVER",
+    "best": 15,
+    "path": [
+      "PAPER",
+      "PIPER",
+      "RIPER",
+      "RIVER",
+      "LIVER",
+      "LOVER",
+      "HOVER"
+    ]
+  },
+  "need": "stone",
+  "tricky": true,
+  "difficulty": {
+    "depth": 4,
+    "pocketsBeside": 2,
+    "traps": [
+      {
+        "at": "PAPER",
+        "door": "PARED",
+        "loses": 6,
+        "pocket": false
+      },
+      {
+        "at": "PIPER",
+        "door": "VIPER",
+        "loses": 6,
+        "pocket": false
+      },
+      {
+        "at": "PAPER",
+        "door": "PACER",
+        "loses": 5,
+        "pocket": false
+      }
+    ],
+    "pocketTrap": true,
+    "parChance": 0
+  },
+  "inkPots": {
+    "pots": [
+      "ROVER",
+      "LITER",
+      "RARER"
+    ],
+    "best": 14,
+    "walk": [
+      "PAPER",
+      "PIPER",
+      "RIPER",
+      "RIVER",
+      "ROVER",
+      "LOVER",
+      "HOVER"
+    ]
+  },
+  "onRoute": {
+    "HOVER": 15,
+    "LIVER": 10,
+    "LOVER": 13,
+    "PAPER": 0,
+    "PIPER": 3,
+    "RIPER": 4,
+    "RIVER": 7,
+    "ROVER": 10
+  },
+  "solve": {
+    "direction": "middle",
+    "texture": "ladder"
+  }
+}
